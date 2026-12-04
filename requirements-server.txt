@@ -1,0 +1,11 @@
+# Production dependencies for the API container (the Docker image installs this file).
+# Pinned to versions verified to work together. requirements.txt stays as the looser dev list.
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-openai==1.8.5
+tavily-python==0.8.5
+beautifulsoup4==4.15.0
+requests==2.34.2
+python-dotenv==1.2.4
+rich==15.0.0
+
